@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.0] - 2026-12-22
+
+### Changed
+
+- Added Flarum 2.1 support and bumped `flarum/core` to `^2.1.0`.
+- Updated the frontend build toolchain (`flarum-webpack-config` 3.1, `webpack-cli` 7).
+- Aligned the composer and package metadata versions with the released tag.
+
 ## [1.2.10] - 2026-10-24
 
 Documentation and confirmation release following a transient admin panel outage on warthunder.tr.

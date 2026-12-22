@@ -1,6 +1,6 @@
 {
   "name": "cengizkemec/cloudflare",
-  "description": "Cloudflare API integration for Flarum 2.0",
+  "description": "Cloudflare API integration for Flarum 2.1",
   "type": "flarum-extension",
   "keywords": ["flarum", "extension", "cloudflare", "cache", "api"],
   "license": "MIT",
@@ -17,7 +17,7 @@
   ],
   "require": {
     "php": "^8.3",
-    "flarum/core": "^2.0.0",
+    "flarum/core": "^2.1.0",
     "guzzlehttp/guzzle": "^7.7"
   },
   "autoload": {
@@ -39,5 +39,5 @@
       "discuss": ""
     }
   },
-    "version": "1.2.10"
+  "version": "1.3.0"
 }

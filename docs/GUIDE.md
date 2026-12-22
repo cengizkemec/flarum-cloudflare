@@ -1,6 +1,6 @@
 # Cloudflare for Flarum – User Guide
 
-This guide explains how to install, configure, and use the Cloudflare extension for Flarum 2.0.
+This guide explains how to install, configure, and use the Cloudflare extension for Flarum 2.1.
 
 ## 1. Installation
 

@@ -1,6 +1,6 @@
 # Cloudflare for Flarum
 
-Cloudflare API integration for Flarum 2.0. Configure your Cloudflare zone settings, purge the cache, and manage common Cloudflare features directly from the Flarum admin panel.
+Cloudflare API integration for Flarum 2.1. Configure your Cloudflare zone settings, purge the cache, and manage common Cloudflare features directly from the Flarum admin panel.
 
 ## Features
 
@@ -25,7 +25,7 @@ Cloudflare API integration for Flarum 2.0. Configure your Cloudflare zone settin
 
 ## Requirements
 
-- Flarum 2.0
+- Flarum 2.1
 - PHP 8.3+
 - Guzzle HTTP client (installed via Composer)
 
